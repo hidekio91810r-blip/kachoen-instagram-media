@@ -8,6 +8,12 @@
  ],
  "videos": [
   {
+   "id": "WsE0CBNrajs",
+   "title": "緑内障の視野の欠けに気づきにくい理由 #Shorts",
+   "theme": "目の病気",
+   "date": "2026-12-15"
+  },
+  {
    "id": "s6Gp8E0tCqM",
    "title": "白内障手術を両目同じ日に受けるとき、保険の給付金に注意 #Shorts",
    "theme": "白内障手術",
@@ -233,12 +239,6 @@
    "title": "飛蚊症の危険なサイン #Shorts",
    "theme": "目の病気",
    "date": "2026-12-13"
-  },
-  "WsE0CBNrajs": {
-   "issue": 24,
-   "title": "緑内障の視野の欠けに気づきにくい理由 #Shorts",
-   "theme": "目の病気",
-   "date": "2026-12-15"
   }
  }
 }
